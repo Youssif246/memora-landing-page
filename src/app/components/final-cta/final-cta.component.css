@@ -1,0 +1,84 @@
+.final-cta-section {
+  position: relative;
+  width: 100%;
+  padding: 12rem 0;
+  background-color: var(--bg-dark-charcoal);
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta-glow-beam {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.08) 0%, rgba(9, 9, 9, 0) 70%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.cta-content-wrapper {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cta-title {
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  color: var(--text-white);
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.cta-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 3.5rem;
+  max-width: 600px;
+}
+
+.cta-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cta-button-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.final-btn {
+  padding: 1.1rem 3rem;
+  font-size: 0.9rem;
+}
+
+.cta-microcopy {
+  font-size: 0.75rem;
+  color: var(--accent-gold);
+  opacity: 0.85;
+  letter-spacing: 0.02em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .final-cta-section {
+    padding: 8rem 0;
+  }
+  .final-btn {
+    padding: 0.9rem 2.2rem;
+  }
+}

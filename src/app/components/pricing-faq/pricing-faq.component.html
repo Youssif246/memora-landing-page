@@ -1,0 +1,111 @@
+<section class="pricing-section" id="pricing">
+  <!-- Glowing Background Mesh -->
+  <div class="pricing-glow"></div>
+
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag reveal-pricing-fade">Investment & Details</span>
+      <h2 class="section-title reveal-pricing-text">
+        Choose the experience your class deserves.
+      </h2>
+      <p class="section-subtitle reveal-pricing-fade">
+        Every graduating class is different. Choose the experience that best preserves your memories, stories, and
+        legacy.
+      </p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <!-- Card 1 -->
+      <div class="pricing-card reveal-pricing-card">
+        <div class="card-glow"></div>
+        <div class="card-header">
+          <span class="plan-tag">Most Popular</span>
+          <h3 class="plan-title">Signature Experience</h3>
+          <p class="plan-desc">Everything most graduating classes need to preserve memories in a beautiful, premium
+            digital experience.</p>
+        </div>
+
+        <div>
+          <div class="plan-price-block">
+            <span class="price-prefix">Starting at</span>
+            <span class="price-amount">$249+</span>
+            <span class="price-note">Ideal for smaller graduating cohorts</span>
+          </div>
+
+          <div class="plan-features">
+            <div class="plan-feat-item">✓ Premium graduation homepage</div>
+            <div class="plan-feat-item">✓ Individual profile page for every student</div>
+            <div class="plan-feat-item">✓ Dedicated teacher tribute pages</div>
+            <div class="plan-feat-item">✓ Shared memories gallery</div>
+            <div class="plan-feat-item">✓ Fully live graduation website</div>
+          </div>
+        </div>
+
+        <div class="plan-cta">
+          <a href="https://forms.gle/Tk6XZ6XmNoJqyZQK7" target="_blank" class="btn-gold plan-btn">Start Your Class
+            Website</a>
+          <span class="cta-microcopy">Pricing varies by class size & customization</span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="pricing-card custom-card reveal-pricing-card">
+        <div class="card-glow"></div>
+
+        <div class="card-header">
+          <span class="plan-tag gold-plan-tag">Premium</span>
+          <h3 class="plan-title">Custom Legacy Experience</h3>
+          <p class="plan-desc">Designed for schools and large cohorts seeking a fully custom graduation experience.</p>
+        </div>
+
+        <div>
+          <div class="plan-price-block">
+            <span class="price-amount custom-price">Custom Quote</span>
+          </div>
+
+          <div class="plan-features">
+            <div class="plan-feat-item">✓ Everything in Signature Experience</div>
+            <div class="plan-feat-item">✓ Fully custom visual identity</div>
+            <div class="plan-feat-item">✓ Custom-designed sections & interactions</div>
+            <div class="plan-feat-item">✓ Tailored storytelling experience</div>
+            <div class="plan-feat-item">✓ Priority support & premium customization</div>
+          </div>
+        </div>
+
+        <div class="plan-cta">
+          <a href="https://forms.gle/Tk6XZ6XmNoJqyZQK7" target="_blank" class="btn-outline plan-btn">Customize Your
+            Experience</a>
+          <span class="cta-microcopy">Tell us your vision — we’ll craft everything</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="pricing-subtext reveal-pricing-fade">
+      Final pricing depends on class size, requested features, and customization level.
+    </p>
+
+    <!-- FAQ Accordion -->
+    <div class="faq-container">
+      <h3 class="faq-section-title reveal-pricing-text">Frequently Asked Questions</h3>
+
+      <div class="faq-accordion reveal-pricing-fade">
+        @for (item of faqs; track item.question; let i = $index) {
+        <div class="faq-item" [class.active]="openFaqIndex === i">
+          <button class="faq-trigger" (click)="toggleFaq(i)">
+            <span class="faq-question">{{ item.question }}</span>
+            <span class="faq-icon-holder">
+              <span class="faq-icon-plus"></span>
+            </span>
+          </button>
+          <div class="faq-content-panel" [style.maxHeight]="openFaqIndex === i ? '200px' : '0px'">
+            <div class="faq-content-inner">
+              <p>{{ item.answer }}</p>
+            </div>
+          </div>
+        </div>
+        }
+      </div>
+    </div>
+  </div>
+</section>

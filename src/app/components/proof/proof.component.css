@@ -1,0 +1,217 @@
+.proof-section {
+  position: relative;
+  width: 100%;
+  padding: 10rem 0;
+  background-color: var(--bg-dark-charcoal);
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.proof-glow {
+  position: absolute;
+  top: 50%;
+  right: 5%;
+  transform: translateY(-50%);
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.08) 0%, transparent 70%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.proof-content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+.proof-tag {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.proof-title {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  color: var(--text-white);
+  margin-bottom: 1.5rem;
+}
+
+.proof-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-white);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  opacity: 0.95;
+}
+
+.proof-social {
+  font-size: 0.95rem;
+  color: var(--accent-gold);
+  line-height: 1.6;
+  margin-bottom: 3rem;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+.proof-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.8rem;
+}
+
+.action-caption {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+
+/* Visual Block styling (Orb / Rings / Glass Card) */
+.proof-visual-block {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  height: 400px;
+}
+
+.visual-orb {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orb-core {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  background: radial-gradient(circle, rgba(201, 169, 110, 0.2) 0%, rgba(9, 9, 9, 0) 70%);
+  border-radius: 50%;
+  filter: blur(15px);
+}
+
+.orb-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 169, 110, 0.15);
+}
+
+.ring-1 {
+  width: 220px;
+  height: 220px;
+}
+
+.ring-2 {
+  width: 300px;
+  height: 300px;
+  border-style: dashed;
+}
+
+.proof-glass-panel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 240px;
+  height: 140px;
+  background: rgba(20, 20, 20, 0.55);
+  border: 1px solid var(--border-glass);
+  border-radius: 12px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.signature-line-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.cohort-text {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--text-white);
+  letter-spacing: 0.05em;
+  font-weight: 500;
+}
+
+.signature-badge {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  color: var(--accent-gold);
+  border: 1px solid var(--accent-gold);
+  border-radius: 20px;
+  padding: 0.25rem 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .proof-section {
+    padding: 6rem 0;
+  }
+  .proof-content-wrapper {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    text-align: center;
+  }
+  .proof-visual-block {
+    order: 2;
+    height: 320px;
+  }
+  .proof-text-block {
+    order: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .proof-actions {
+    align-items: center;
+  }
+  .proof-glow {
+    top: 20%;
+    right: 50%;
+    transform: translate(50%, -50%);
+  }
+}
+
+@media (max-width: 480px) {
+  .visual-orb {
+    width: 260px;
+    height: 260px;
+  }
+  .ring-2 {
+    width: 260px;
+    height: 260px;
+  }
+  .ring-1 {
+    width: 180px;
+    height: 180px;
+  }
+  .proof-glass-panel {
+    width: 200px;
+    height: 120px;
+    padding: 1rem;
+  }
+  .cohort-text {
+    font-size: 1rem;
+  }
+}
